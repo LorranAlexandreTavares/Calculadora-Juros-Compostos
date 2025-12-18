@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Juros Compostos",
+  "description": "Uma calculadora interativa para simular e visualizar o crescimento de investimentos com juros compostos, apresentando os resultados em gráficos e tabelas detalhadas.",
+  "requestFramePermissions": []
+}
